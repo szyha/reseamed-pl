@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+
 import { readFileSync, writeFileSync } from 'node:fs';
 
 const [listPath, readmePath] = process.argv.slice(2);

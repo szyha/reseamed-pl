@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: GPL-3.0-only -->
+<resources>
+    <string name="remove_ads">Remove Yanosik ads</string>
+    <string name="remove_ads_description">Removes banner ads, splash/start adverts, voice adverts, sponsored map and route POIs and \"Enable PRO\" upsells, and selects the ad-free map style.</string>
+    <string name="unlock_pro">Unlock Yanosik PRO</string>
+    <string name="unlock_pro_description">Reports an active premium entitlement and unlocks the PRO-only settings (view after launch, floating icon).</string>
+    <string name="remove_radio">Remove Yanosik radio</string>
+    <string name="remove_radio_description">Removes the built-in Radio Yanosik from the main screen and the map button, and stops its player so the app no longer takes over the media controls.</string>
+    <string name="bypass_android_auto">Bypass Android Auto certificate checks</string>
+    <string name="bypass_android_auto_description">Bypasses the Car App Library host certificate validation so Yanosik works on Android Auto.</string>
+    <string name="remove_settings_button">Remove map settings button</string>
+    <string name="remove_settings_button_description">Removes the settings cog button from the map.</string>
+    <string name="tiny_map_shelf">Tiny map shelf</string>
+    <string name="tiny_map_shelf_description">Leaves only a floating search box at the bottom of the map.</string>
+    <string name="block_telemetry">Block Yanosik telemetry</string>
+    <string name="block_telemetry_description">Blocks analytics, crash reporting, usage statistics, the notiOne SDK and Wi-Fi/cell tower data collection. Location reporting for POI alerts and traffic keeps working.</string>
+    <string name="home_dark_mode">Home screen dark mode</string>
+    <string name="home_dark_mode_description">Makes the home screen, user profile settings and achievements follow the system light or dark theme.</string>
+</resources>

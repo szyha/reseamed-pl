@@ -1,5 +1,6 @@
 [bundle]
-name = "example-patches"
-author = "Your Name"
-description = "Example patches for Reseam"
+name = "reseamed-pl"
+author = "szyha"
+description = "Experimental Reseam patches for Polish applications"
+license = "GPL-3.0-only"
 format_version = 1

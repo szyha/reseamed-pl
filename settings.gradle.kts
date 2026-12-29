@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+
 pluginManagement {
     repositories {
         mavenCentral()
@@ -12,7 +14,7 @@ pluginManagement {
 }
 
 plugins {
-    id("app.reseam.workspace") version "1.7.0"
+    id("app.reseam.workspace") version "1.8.1"
 }
 
-rootProject.name = "example-patches"
+rootProject.name = "reseamed-pl"
