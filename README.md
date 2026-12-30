@@ -1,10 +1,20 @@
-[![Add to Reseam](.github/assets/add-to-reseam.svg)](https://reseam.app/add/?url=https%3A%2F%2Fgithub.com%2Fszyha%2Freseamed-pl)
+<p align="center">
+  <a href="https://reseam.app/add/?url=https%3A%2F%2Fgithub.com%2Fszyha%2Freseamed-pl"><img src="./.github/assets/add-to-reseam.svg" alt="Add to Reseam" height="48"></a>
+</p>
 
 # reseamed-pl
 
 Experimental Reseam patch bundle for Polish Android apps, currently Yanosik.
 
 The Yanosik patches are inspired by the patches in the [Morphe project (`morphed-pl`)](https://github.com/RikoDEV/morphed-pl).
+
+## Signing key
+
+Trust this public key for the `reseamed-pl` bundle:
+
+```text
+2b158e225d53b38694fbc1202b04ae65ba8e2ff71459b3239dbf4f89c98c92ad
+```
 
 ## Patches
 
@@ -30,20 +40,6 @@ The Yanosik patches are inspired by the patches in the [Morphe project (`morphed
 **Yanosik** (`pl.neptis.yanosik.mobi.android`) 26.11.1 and newer, tested on **26.11.1** (version code `6012232`).
 
 The patches target the package without a version pin, so later versions are attempted too. When a new app version changes the targeted code, patching fails with a fingerprint error until the bundle is updated.
-
-### Install notes
-
-- Patched builds are signed with your Reseam patching key, not the Google Play key. Uninstall the Play Store version before installing a patched build, and back up app data first if needed.
-- Play Store updates will not install over a patched build. Download the new splits and patch them again.
-- New app versions can require updated fingerprints before the patches apply.
-
-## Signing key
-
-Trust this public key for the `reseamed-pl` bundle:
-
-```text
-2b158e225d53b38694fbc1202b04ae65ba8e2ff71459b3239dbf4f89c98c92ad
-```
 
 ## Attribution and license
 
