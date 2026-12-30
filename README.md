@@ -22,26 +22,26 @@ Trust this public key for the `reseamed-pl` bundle:
 
 | Patch | What it does |
 |---|---|
-| Block Yanosik telemetry | Blocks analytics, crash reporting, usage statistics, the notiOne SDK and Wi-Fi and cell tower data collection. Location reporting for POI alerts and traffic keeps working. |
+| Block Yanosik telemetry | Blocks analytics, crash reporting, usage statistics, the notiOne SDK, and Wi-Fi and cell tower data collection. Location reporting for POI alerts and traffic keeps working. |
 | Bypass Android Auto certificate checks | Bypasses the Car App Library host certificate validation so Yanosik works on Android Auto. |
 | Home screen dark mode | Makes the home screen, user profile settings and achievements follow the system light or dark theme. |
 | Remove map settings button | Removes the settings cog button from the map. |
-| Remove Yanosik ads | Removes banner ads, splash and start adverts, voice adverts, sponsored map and route POIs and "Enable PRO" upsells. Selects the ad-free map style. |
+| Remove Yanosik ads | Removes banner ads, splash and start adverts, voice adverts, sponsored map POIs, route POIs and "Enable PRO" upsells. Selects the ad-free map style. |
 | Remove Yanosik radio | Removes the built-in Radio Yanosik from the main screen and the map button, and stops its player so the app no longer takes over the media controls. |
 | Tiny map shelf | Leaves only a floating search box at the bottom of the map. |
-| Unlock Yanosik PRO | Reports an active premium entitlement and unlocks the PRO-only settings such as view after launch and floating icon. |
+| Unlock Yanosik PRO | Reports an active premium entitlement and unlocks the PRO-only settings, such as showing the view after launch and the floating icon. |
 
 <!-- patches:end -->
 
 ### Supported app
 
-**Yanosik** (`pl.neptis.yanosik.mobi.android`) 26.11.1 and newer, tested on **26.11.1** (version code `6012232`).
+**Yanosik** (`pl.neptis.yanosik.mobi.android`) **26.11.1** (version code `6012232`).
 
-The patches target the package without a version pin, so later versions are attempted too. When a new app version changes the targeted code, patching fails with a fingerprint error until the bundle is updated.
+The patches are pinned to this version and are skipped on any other version.
 
 ## Attribution and license
 
-Inspired by the patches in the [Morphe project (`morphed-pl`)](https://github.com/RikoDEV/morphed-pl) (GPL-3.0).
+This bundle adapts work from the [Morphe project (`morphed-pl`)](https://github.com/RikoDEV/morphed-pl) (GPL-3.0).
 
 Original patches and extension source under `apps/` are licensed under
 GPL-3.0-only. See [LICENSE](LICENSE) and [NOTICE](NOTICE) for third-party notices.
