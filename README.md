@@ -6,8 +6,6 @@
 
 Experimental Reseam patch bundle for Polish Android apps, currently Yanosik.
 
-The Yanosik patches are inspired by the patches in the [Morphe project (`morphed-pl`)](https://github.com/RikoDEV/morphed-pl).
-
 ## Signing key
 
 Trust this public key for the `reseamed-pl` bundle:
@@ -24,14 +22,14 @@ Trust this public key for the `reseamed-pl` bundle:
 
 | Patch | What it does |
 |---|---|
-| Block Yanosik telemetry | Blocks analytics, crash reporting, usage statistics, the notiOne SDK and Wi-Fi/cell tower data collection. Location reporting for POI alerts and traffic keeps working. |
+| Block Yanosik telemetry | Blocks analytics, crash reporting, usage statistics, the notiOne SDK and Wi-Fi and cell tower data collection. Location reporting for POI alerts and traffic keeps working. |
 | Bypass Android Auto certificate checks | Bypasses the Car App Library host certificate validation so Yanosik works on Android Auto. |
 | Home screen dark mode | Makes the home screen, user profile settings and achievements follow the system light or dark theme. |
 | Remove map settings button | Removes the settings cog button from the map. |
-| Remove Yanosik ads | Removes banner ads, splash/start adverts, voice adverts, sponsored map and route POIs and "Enable PRO" upsells, and selects the ad-free map style. |
+| Remove Yanosik ads | Removes banner ads, splash and start adverts, voice adverts, sponsored map and route POIs and "Enable PRO" upsells. Selects the ad-free map style. |
 | Remove Yanosik radio | Removes the built-in Radio Yanosik from the main screen and the map button, and stops its player so the app no longer takes over the media controls. |
 | Tiny map shelf | Leaves only a floating search box at the bottom of the map. |
-| Unlock Yanosik PRO | Reports an active premium entitlement and unlocks the PRO-only settings (view after launch, floating icon). |
+| Unlock Yanosik PRO | Reports an active premium entitlement and unlocks the PRO-only settings such as view after launch and floating icon. |
 
 <!-- patches:end -->
 
