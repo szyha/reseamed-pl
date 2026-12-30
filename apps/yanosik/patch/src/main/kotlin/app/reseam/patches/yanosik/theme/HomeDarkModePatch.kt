@@ -10,7 +10,7 @@ import app.reseam.yanosik.dark.bindings.DarkHome
 val homeDarkMode =
     patch(YanosikPatchStrings.homeDarkMode) {
         description(YanosikPatchStrings.homeDarkModeDescription)
-        compatibleWith("pl.neptis.yanosik.mobi.android")
+        compatibleWith("pl.neptis.yanosik.mobi.android"("26.11.1", 6012232))
         dependsOn(identityCrisisIntegrity)
 
         execute {

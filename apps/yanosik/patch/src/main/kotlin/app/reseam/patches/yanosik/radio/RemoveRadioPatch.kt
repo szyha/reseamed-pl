@@ -11,7 +11,7 @@ import app.reseam.patches.yanosik.kotlinUnitInstance
 val removeRadio =
     patch(YanosikPatchStrings.removeRadio) {
         description(YanosikPatchStrings.removeRadioDescription)
-        compatibleWith("pl.neptis.yanosik.mobi.android")
+        compatibleWith("pl.neptis.yanosik.mobi.android"("26.11.1", 6012232))
         dependsOn(identityCrisisIntegrity)
 
         execute {

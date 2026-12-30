@@ -12,7 +12,7 @@ import app.reseam.patches.yanosik.kotlinUnitInstance
 val blockTelemetry =
     patch(YanosikPatchStrings.blockTelemetry) {
         description(YanosikPatchStrings.blockTelemetryDescription)
-        compatibleWith("pl.neptis.yanosik.mobi.android")
+        compatibleWith("pl.neptis.yanosik.mobi.android"("26.11.1", 6012232))
         dependsOn(identityCrisisIntegrity)
 
         execute {

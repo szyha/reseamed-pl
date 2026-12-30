@@ -12,7 +12,7 @@ import app.reseam.yanosik.ads.bindings.ProTiles
 val removeAds =
     patch(YanosikPatchStrings.removeAds) {
         description(YanosikPatchStrings.removeAdsDescription)
-        compatibleWith("pl.neptis.yanosik.mobi.android")
+        compatibleWith("pl.neptis.yanosik.mobi.android"("26.11.1", 6012232))
         dependsOn(identityCrisisIntegrity)
 
         execute {

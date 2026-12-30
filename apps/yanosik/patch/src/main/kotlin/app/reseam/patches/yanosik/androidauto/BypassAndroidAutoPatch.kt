@@ -9,7 +9,7 @@ import app.reseam.patches.yanosik.identityCrisisIntegrity
 val bypassAndroidAutoCertificateChecks =
     patch(YanosikPatchStrings.bypassAndroidAuto) {
         description(YanosikPatchStrings.bypassAndroidAutoDescription)
-        compatibleWith("pl.neptis.yanosik.mobi.android")
+        compatibleWith("pl.neptis.yanosik.mobi.android"("26.11.1", 6012232))
         dependsOn(identityCrisisIntegrity)
 
         execute {

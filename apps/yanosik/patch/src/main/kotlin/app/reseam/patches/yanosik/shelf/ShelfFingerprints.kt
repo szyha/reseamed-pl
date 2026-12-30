@@ -164,7 +164,7 @@ internal fun PatchRuntime.shelfTargets(): ShelfTargets {
             .next { resultOf(Type.Boolean) }
             .captureAs("visible", Type.Boolean)
 
-    // The shadow modifier takes the elevation three arguments in, after the modifier and float.
+    // The shadow modifier takes the elevation as its third argument, after the modifier and float.
     val shadowElevation =
         sheetInvoke
             .points("Sheet shadow") {

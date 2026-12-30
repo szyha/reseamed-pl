@@ -11,7 +11,7 @@ private const val NEGLIGIBLE_ELEVATION = 0.0001f
 val tinyMapShelf =
     patch(YanosikPatchStrings.tinyMapShelf) {
         description(YanosikPatchStrings.tinyMapShelfDescription)
-        compatibleWith("pl.neptis.yanosik.mobi.android")
+        compatibleWith("pl.neptis.yanosik.mobi.android"("26.11.1", 6012232))
         dependsOn(identityCrisisIntegrity)
 
         execute {
