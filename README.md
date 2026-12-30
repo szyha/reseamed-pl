@@ -18,7 +18,7 @@ Trust this public key for the `reseamed-pl` bundle:
 
 <!-- patches:start -->
 
-### `pl.neptis.yanosik.mobi.android`
+### `pl.neptis.yanosik.mobi.android` 26.11.1
 
 | Patch | What it does |
 |---|---|
