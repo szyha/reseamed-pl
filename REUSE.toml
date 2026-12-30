@@ -1,0 +1,32 @@
+version = 1
+
+# Project source
+
+[[annotations]]
+path = ["**"]
+SPDX-FileCopyrightText = "2026 szyha <mail@szyha.ovh>"
+SPDX-License-Identifier = "GPL-3.0-only"
+
+# Reseam patches template (AGPL-3.0-or-later)
+
+[[annotations]]
+path = [
+    ".github/workflows/release.yml",
+    ".github/scripts/patch-list.mjs",
+    ".github/assets/add-to-reseam.svg",
+    "settings.gradle.kts",
+]
+SPDX-FileCopyrightText = "2026 Reseam contributors <https://reseam.app>"
+SPDX-License-Identifier = "AGPL-3.0-or-later"
+
+# Gradle wrapper
+
+[[annotations]]
+path = [
+    "gradle/wrapper/gradle-wrapper.jar",
+    "gradle/wrapper/gradle-wrapper.properties",
+    "gradlew",
+    "gradlew.bat",
+]
+SPDX-FileCopyrightText = "2015-2024 the original authors"
+SPDX-License-Identifier = "Apache-2.0"
